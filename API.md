@@ -4,8 +4,9 @@ we make some protocol to communicate between PC and mobile.
 - [TCP connection](https://github.com/I-EGO/I-EGO/wiki/API#TCP-connection)
 - [Data transmission](https://github.com/I-EGO/I-EGO/wiki/API#Data-transmission)
 - [Record transmission](https://github.com/I-EGO/I-EGO/wiki/API#Record-transmission)
-- [Result transmission](https://github.com/I-EGO/I-EGO/wiki/API#Result-transmission)<br>
-
+- [Result transmission](https://github.com/I-EGO/I-EGO/wiki/API#Result-transmission)
+- [mobile UI](https://github.com/I-EGO/I-EGO/wiki/API#mobile-UI)
+[precautions](https://github.com/I-EGO/I-EGO/wiki/API#precautions)
 ## UDP connection
 when user click connect button in PC, PC send broadcast message using UDP.
 ```python
@@ -55,6 +56,9 @@ TCPqueue.append('loading'.encode())
 TCPqueue.append(('result ' + str(result)).encode())
 ```
 then mobile display result.
+
+## Mobile UI
+
 
 # precautions
 1. every data appended on TCPqueue, must be string data & encoded.

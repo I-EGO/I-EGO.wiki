@@ -10,15 +10,24 @@
 - 
 ```
 <br><br>
-## Which functions does I-EGO have?
-```
-- 손승범 
-Github : 
-E-mail : asdfghjkkl59@gmail.com
-- 곽민제
-- 이예지
-```
-<br><br>
+# Developers
 
+- 손승범
+
+  > Github : asdfghjkkl11 (https://github.com/asdfghjkkl11)
+  >
+  > E-mail : asdfghjkkl59@gmail.com
+
+- 곽민제
+
+  > Github : minje46 (https://github.com/minje46)
+  >
+  > E-mail : kwakline@naver.com
+
+- 이예지
+
+  > Github : YAEJILEE (https://github.com/YAEJILEE)
+  >
+  > E-mail : yejile717@gamil.com
 ***
 Links

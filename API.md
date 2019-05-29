@@ -5,10 +5,15 @@ we make some protocol to communicate between PC and mobile.
 - [Data transmission](https://github.com/I-EGO/I-EGO/wiki/API#Data-transmission)
 - [Result transmission](https://github.com/I-EGO/I-EGO/wiki/API#Result-transmission)
 <br>
+
 ### UDP connection
+
 ### TCP connection
+
 ### Data transmission
+
 ### Result transmission
+
 ```gradle
 dependencies {
     implementation "com.github.skydoves:colorpickerview:2.1.3"

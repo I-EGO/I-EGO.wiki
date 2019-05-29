@@ -173,29 +173,157 @@ mobile application has 8 status
 * [End](https://github.com/I-EGO/I-EGO/wiki/API#End)
 
 ### init
-
+defulat status, it doesn't working.
+if application this status, something is going wrong.
 
 ### Intro
-
+if application start, change status Intro.
+start UDP thread.
+```C#
+case testStatus.Intro:
+   test.instance.startT2();
+   test.instance.Init();
+   tex = new Texture2D(2, 2);
+   break;
+```
 
 ### Connect
-
+if receive one's IP from UDP broadcast, change status connect.
+start TCP thread.
+```C#
+case testStatus.Connect:
+   test.instance.startT1();
+   break;
+```
 
 ### Image
-
+if receive image data, change status image.
+show image on display.
+```C#
+case testStatus.Image:
+   tex.LoadImage(test.instance.getData());
+   float width = tex.width;
+   float height = tex.height;
+   test.instance.image.sprite = Sprite.Create(tex, new Rect(0, 0, width, height), new Vector2());
+   test.instance.image.gameObject.SetActive(true);
+   test.instance.setData(null);
+   if (tf)
+   {
+      tf = false;
+   }
+   break;
+```
 
 ### Video
-
+if receive video data, change status video.
+show video on display.
+playing video use [google vr sdk](https://developers.google.com/vr/develop/unity/media-app-template) 
+```C#
+case testStatus.Video:
+   byte[] temp = test.instance.getData();
+   queue.Enqueue(temp);
+   queue1.Enqueue(param1);
+   queue2.Enqueue(param2);
+   if (tf)
+   {
+      videostart();
+      tf = false;
+   }
+   break;
+```
 
 ### Loading
-
-
+if waiting to complete receive data, change status loading.
+show text how much progress receiving data 
+```C#
+case testStatus.Loading:
+   if (tf)
+   {
+      if (datasize == 0)
+         loading.text = "Analysis Loading.......";
+      test.instance.loading.SetActive(true);
+   }
+   break;
+```
+```C#
+if (curState == testStatus.Loading)
+{
+   if (datasize != 0)
+   loading.text = "loading : " + progress + "%";
+}
+```
 ### Result
+if receive result from PC, change status result.
+show result on display.
+```C#
+else if (curState == testStatus.Result)
+{
+   RectTransform rt = goN.GetComponent<RectTransform>();
+   if (rt.anchoredPosition.x < N)
+   {
+      rt.anchoredPosition = new Vector2(rt.anchoredPosition.x + 1, rt.anchoredPosition.y);
+   }
+   else if (rt.anchoredPosition.x > N)
+   {
+      rt.anchoredPosition = new Vector2(rt.anchoredPosition.x - 1, rt.anchoredPosition.y);
+   }
 
+   rt = goE.GetComponent<RectTransform>();
+   if (rt.anchoredPosition.x < E)
+   {
+      rt.anchoredPosition = new Vector2(rt.anchoredPosition.x + 1, rt.anchoredPosition.y);
+   }
+   else if (rt.anchoredPosition.x > E)
+   {
+      rt.anchoredPosition = new Vector2(rt.anchoredPosition.x - 1, rt.anchoredPosition.y);
+   }
+
+   rt = goO.GetComponent<RectTransform>();
+   if (rt.anchoredPosition.x < O)
+   {
+      rt.anchoredPosition = new Vector2(rt.anchoredPosition.x + 1, rt.anchoredPosition.y);
+   }
+   else if (rt.anchoredPosition.x > O)
+   {
+      rt.anchoredPosition = new Vector2(rt.anchoredPosition.x - 1, rt.anchoredPosition.y);
+   }
+
+   rt = goC.GetComponent<RectTransform>();
+   if (rt.anchoredPosition.x < C)
+   {
+      rt.anchoredPosition = new Vector2(rt.anchoredPosition.x + 1, rt.anchoredPosition.y);
+   }
+   else if (rt.anchoredPosition.x > C)
+   {
+      rt.anchoredPosition = new Vector2(rt.anchoredPosition.x - 1, rt.anchoredPosition.y);
+   }
+
+   rt = goA.GetComponent<RectTransform>();
+   if (rt.anchoredPosition.x < A)
+   {
+      rt.anchoredPosition = new Vector2(rt.anchoredPosition.x + 1, rt.anchoredPosition.y);
+   }
+   else if (rt.anchoredPosition.x > A)
+   {
+      rt.anchoredPosition = new Vector2(rt.anchoredPosition.x - 1, rt.anchoredPosition.y);
+   }
+   rN.text = "Neuroticism : " + (N + 50).ToString();
+   rE.text = "Extraversion : " + (E + 50).ToString();
+   rO.text = "Openness : " + (O + 50).ToString();
+   rC.text = "Conscientiousness : " + (C + 50).ToString();
+   rA.text = "Agreeableness : " + (A + 50).ToString();
+}
+```
 
 ### End
-
-
+if end of application , change status end.
+terminate all thread.
+```C#
+case testStatus.End:
+   test.instance.joinT1();
+   test.instance.joinT2();
+   break;
+```
 
 # precautions
 1. every data appended on TCPqueue, must be string data & encoded.

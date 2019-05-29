@@ -4,7 +4,7 @@
   based on big five dimensions of personality.
 - I-EGO는 big 5 성격을 기반으로 하는 성격테스트 VR 어플리케이션 입니다.
 ```
-<br><br>
+
 # Which functions does I-EGO have?
 
 ```
@@ -18,9 +18,6 @@
 
 - Personality result : Show the personality result what user has.
 ```
-
-
-<br><br>
 # Developers
 
 - 손승범

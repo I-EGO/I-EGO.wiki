@@ -11,7 +11,8 @@
 - VR application : Provide videos which are related to questions 
                    based on questionaires of big five personality test.
 
-- Collect data : Collect the brainwave data while user is watching videos with VR application.
+- Collect data : Collect the brainwave data 
+                 while user is watching videos with VR application.
 
 - Analysis data : Analysis brainwave data with CNN which is one of the deep learning.
 

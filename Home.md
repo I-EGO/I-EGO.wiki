@@ -40,5 +40,5 @@
 ***
 
 # 1. [Introduction](https://github.com/I-EGO/I-EGO/wiki/1.-Introduction)
-# 2. Implement
-# 3. How to use
+# 2. [Implement](https://github.com/I-EGO/I-EGO/wiki/2.-Implement)
+# 3. [How to use](https://github.com/I-EGO/I-EGO/wiki/3.-How-to-use)

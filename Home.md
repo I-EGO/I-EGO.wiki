@@ -8,7 +8,8 @@
 # Which functions does I-EGO have?
 
 ```
-- VR application : Provide videos which are related to questions based on questionaires of big five personality test.
+- VR application : Provide videos which are related to questions 
+                   based on questionaires of big five personality test.
 
 - Collect data : Collect the brainwave data while user is watching videos with VR application.
 

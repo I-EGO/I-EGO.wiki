@@ -5,7 +5,7 @@ we make some protocol to communicate between PC and mobile.
 - [Data transmission](https://github.com/I-EGO/I-EGO/wiki/API#Data-transmission)
 - [Record transmission](https://github.com/I-EGO/I-EGO/wiki/API#Record-transmission)
 - [Result transmission](https://github.com/I-EGO/I-EGO/wiki/API#Result-transmission)
-- [mobile UI](https://github.com/I-EGO/I-EGO/wiki/API#mobile-UI)
+- [mobile UI](https://github.com/I-EGO/I-EGO/wiki/API#mobile-UI)<br>
 [precautions](https://github.com/I-EGO/I-EGO/wiki/API#precautions)
 
 ## UDP connection

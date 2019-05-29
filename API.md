@@ -6,21 +6,21 @@ we make some protocol to communicate between PC and mobile.
 - [Record transmission](https://github.com/I-EGO/I-EGO/wiki/API#Record-transmission)
 - [Result transmission](https://github.com/I-EGO/I-EGO/wiki/API#Result-transmission)<br>
 
-### UDP connection
+## UDP connection
 when user click connect button in PC, PC send broadcast message using UDP.
 ```python
 UDPqueue.append('broadcast')
 ```
 if mobile recieve 'broadcast', resend one's ip.
 
-### TCP connection
+## TCP connection
 When user picked one of the ip user got, PC send selected ip using UDP.
 ```python
 UDPqueue.append(msg)
 ```
 if mobile recieve one's ip, try to connect TCP socket.
 
-### Data transmission
+## Data transmission
 if user wnat to send data, load on TCPqueue.
 first, send message following format.
  * 'data'
@@ -38,7 +38,7 @@ TCPqueue.append('end'.encode())
 ```
 mobile receive message and data.
 
-### Record transmission
+## Record transmission
 when user want to strat recording eeg data, send message 'start'.
 when user want to stop recording eeg data, send message 'stop'.
 ```python
@@ -47,7 +47,7 @@ TCPqueue.append('stop'.encode())
 ```
 mobile excute corresponding api is provided by [Looxid Labs](https://looxidlabs.com/)
 
-### Result transmission
+## Result transmission
 when user display result on mobile, send 'result' message and result.
 send 'loading' message together, user can puase data playing on mobile.
 ```python

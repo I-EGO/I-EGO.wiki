@@ -2,14 +2,15 @@
 ```
 - The I-EGO is a project that classifies sensibility using EEG brain waves.
 - Additionally, We implemented application 
-  that figure out user's personality while they are watching videos with VR device based on I-EGO project.
+  that figure out user's personality while they are watching videos with VR device 
+  based on I-EGO project.
 ```
 
 # Which functions does I-EGO have?
 
 ```
 - VR application : Provide videos which are related to questions 
-                   based on questionaires of big five personality test.
+                   based on big five personality test.
 
 - Collect data : Collect the brainwave data 
                  while user is watching videos with VR application.

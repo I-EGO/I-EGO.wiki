@@ -6,7 +6,7 @@
   based on I-EGO project.
 ```
 
-# Which functions does I-EGO have?
+# Which functions does I-EGO application have?
 
 ```
 - VR application : Provide videos which are related to questions 

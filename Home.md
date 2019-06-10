@@ -15,11 +15,18 @@
 - Collect data : Collect the brainwave data 
                  while user is watching videos with VR application.
 
-- Analysis data : Analysis brainwave data with CNN which is one of the deep learning.
+- Analysis data : A binary classification of EEG signal data with LSTM deep learning algorithm.
 
 - Personality result : Show the personality result what user has.
+
 ```
 # Developers
+
+- 이예지
+
+  > Github : YAEJILEE (https://github.com/YAEJILEE)
+  >
+  > E-mail : yejile717@gamil.com
 
 - 손승범
 
@@ -33,11 +40,7 @@
   >
   > E-mail : kwakline@naver.com
 
-- 이예지
 
-  > Github : YAEJILEE (https://github.com/YAEJILEE)
-  >
-  > E-mail : yejile717@gamil.com
 
 ***
 

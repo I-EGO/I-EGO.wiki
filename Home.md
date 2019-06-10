@@ -1,7 +1,6 @@
 # What is the I-EGO?
+![졸업작품19조.png](https://github.com/I-EGO/I-EGO/blob/master/images/졸업작품19조.png)
 ```
-![result_mobile.jpg](https://github.com/I-EGO/I-EGO/blob/master/images/result_mobile.jpg)
-
 - The "I-EGO" is a project that classifies sensibility(valence ,arousal) based on EEG brain waves.
 - Additionally, We implemented application 
   that figure out user's personality while they are watching videos with VR device 

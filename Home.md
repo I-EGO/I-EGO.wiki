@@ -21,6 +21,16 @@
 - Personality result : Show the personality result what user has.
 
 ```
+
+***
+
+### 1. [Project-Overview](https://github.com/I-EGO/I-EGO/wiki/1.-Project-Overview)
+### 2. [Installation Environment](https://github.com/I-EGO/I-EGO/wiki/2.--Installation-Environment)
+### 3. [How to use](https://github.com/I-EGO/I-EGO/wiki/3.-How-to-use)
+### 4. [API and Explain source code](https://github.com/I-EGO/I-EGO/wiki/4.-API-and-Explain-source-code)
+### [PPT Download](https://github.com/I-EGO/I-EGO/raw/master/Presentation.pptx)
+***
+
 # Developers
 
 - 이예지
@@ -41,11 +51,3 @@
   >
   > E-mail : kwakline@naver.com
 
-
-***
-
-# 1. [Project-Overview](https://github.com/I-EGO/I-EGO/wiki/1.-Project-Overview)
-# 2. [Installation Environment](https://github.com/I-EGO/I-EGO/wiki/2.--Installation-Environment)
-# 3. [How to use](https://github.com/I-EGO/I-EGO/wiki/3.-How-to-use)
-# 4. [API and Explain source code](https://github.com/I-EGO/I-EGO/wiki/4.-API-and-Explain-source-code)
-***
